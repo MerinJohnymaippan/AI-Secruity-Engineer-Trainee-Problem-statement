@@ -1,0 +1,11 @@
+name,email
+John,john@example.com
+David,david@example.com
+Sarah,sarah@example.com
+Alex,alex@example.com
+Mary,mary@example.com
+Emma,emma@example.com
+Liam,liam@example.com
+John Duplicate,JOHN@example.com
+Sarah Duplicate, sarah@example.com 
+Invalid User,not-an-email
